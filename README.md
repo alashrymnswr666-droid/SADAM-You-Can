@@ -1,4 +1,4 @@
-كيفيه اختراق شبكات المايكروتيك ( الكروت ) :
+كيظزةزتللفيه اختراق شبكات المايكروتيك ( الكروت ) :
 
 - الاوامر :
 $ pkg update -y
@@ -47,3 +47,4 @@ https://www.youtube.com/channel/UC6KWVWMUn210EJYDyUHQhKQ
 الجروب @alsharabii ,   
 الموقع https://termuxalsharabi.blogspot.com
 https://t.me/termuxalsharabi
+
